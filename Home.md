@@ -1,4 +1,4 @@
-#Welcome to the PQDashboard wiki!
+#Welcome to the PQ Dashboard wiki!
 #PREREQUISITES
 The following hardware and software items are required before the Open PQ Dashboard and openXDA can be successfully installed.  The operating system, database server, and web server are assumed to be standard IT infrastructure and are not addressed in the installation document.  The .NET framework, Highcharts, and jQWidgets are commercially available third party software packages.  If a prerequisite software element is already installed, the respective section of the installation document can be skipped.
 
