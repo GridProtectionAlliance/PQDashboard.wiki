@@ -16,10 +16,10 @@ Also note, the default configuration of IIS does not include the ASP.NET 4.5 or 
 
 ##Software
 * .NET 3.5 SP1 (required by SQL Server 2012)
-* .NET 4.5 (required by Open PQ Dashboard)
-* SQL Server 2012 with management tools (free Express version is fine)
+* .NET 4.6
+* SQL Server 2012 with management tools (free Express version is fine but has 10GB size limit)
 * IIS web server (ASP.NET 4.5 and Windows Authentication required)
-* Highcharts v4.0.4 or newer
+* Highcharts v4.0.4 (newer versions have caused some problems)
 * jQWidgets 3.6.0 or newer
 * openHistorian 2.0
 
