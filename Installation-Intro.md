@@ -27,9 +27,9 @@ Also note, the default configuration of IIS does not include the ASP.NET 4.5 or 
 * Mozilla Firefox
 
 ## Installation Steps
-[Download the installer](Installation Download)
-[Installing](Installation Walkthrough)
+* [Download the installer](Installation Download)
+* [Installing](Installation Walkthrough)
 
 ## Configuration Steps
 
-[How to configure the PQ Dashboard](Configuration)
+* [How to configure the PQ Dashboard](Configuration)
