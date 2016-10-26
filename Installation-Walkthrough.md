@@ -1,5 +1,5 @@
 ## Download the Installer
-1. Go to the PQ Dashboard [releases](https://github.com/GridProtectionAlliance/PQDashboard/releases) page and download the latest stable release by clicking on the link that says PQDashboard.Installs.zip
+1. Go to the PQ Dashboard [releases](https://github.com/GridProtectionAlliance/PQDashboard/releases) page and download the latest stable release by clicking on the link: PQDashboard.Install.zip
 * Extract the zip file to the folder of your choice.
 
 ## Running the Installer
