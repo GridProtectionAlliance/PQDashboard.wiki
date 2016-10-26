@@ -10,7 +10,7 @@ Also note, the default configuration of IIS does not include the ASP.NET 4.5 or 
 ##Minimum Hardware
 * 2.0 GHz processor
 * 2.0 GB of memory
-* 50 GB of available disk space for installation and testing
+* 10 GB of available disk space for installation and testing
 * Operational disk space requirements will be proportional to the volume of input data
 
 ### Software
