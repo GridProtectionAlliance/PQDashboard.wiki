@@ -18,8 +18,8 @@ Also note, the default configuration of IIS does not include the ASP.NET 4.5 or 
 * .NET 4.6
 * SQL Server 2012 with management tools (free Express version is fine but has 10GB size limit)
 * IIS web server (ASP.NET 4.5 and Windows Authentication required)
-* [openHistorian 2.0](https://github.com/GridProtectionAlliance/openXDA)
-* [openXDA 2.0](https://github.com/GridProtectionAlliance/openHistorian) installed and configured.
+* [openHistorian 2.0](https://github.com/GridProtectionAlliance/openHistorian)
+* [openXDA 2.0](https://github.com/GridProtectionAlliance/openXDA) installed and configured.
 
 ### Compatible Browsers
 * Internet Explorer 9 or newer
