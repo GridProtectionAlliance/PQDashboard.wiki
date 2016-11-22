@@ -1,4 +1,4 @@
-1. Go to the openXDA web manager by typing http://localhost:8989
+1. Go to the openXDA web manager by entering http://localhost:8989 in your web browser's url bar.
 ![](http://gridprotectionalliance.org/images/products/PQDashboard/PQDashboardConfiguration1.png)
 
 ## Creating and Managing Users and Groups
