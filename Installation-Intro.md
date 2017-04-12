@@ -7,7 +7,8 @@ Also note, the default configuration of IIS does not include the ASP.NET 4.5 or 
 
 ### Operating System
 64-bit Windows 7 or Windows Server 2008 R2 (or later versions)
-##Minimum Hardware
+
+### Minimum Hardware
 * 2.0 GHz processor
 * 2.0 GB of memory
 * 10 GB of available disk space for installation and testing
@@ -27,7 +28,7 @@ Also note, the default configuration of IIS does not include the ASP.NET 4.5 or 
 * Mozilla Firefox
 
 ## Installation Steps
-* [Downloading and running the installer](Installation Walkthrough)
+* [Downloading and running the installer](Installation-Walkthrough)
 
 ## Configuration Steps
 
