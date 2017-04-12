@@ -5,6 +5,6 @@ The Open PQ Dashboard is an open source software (OSS) application developed for
 ## Contents
 * [Description](Description)
 * [Benefits](Benefits)
-* [Installation](Installation Intro)
-* [User and Dashboard Configuration](User and Dashboard Configuration)
-* [Operation Instructions](Operation Instructions)
+* [Installation](Installation-Intro)
+* [User and Dashboard Configuration](User-and-Dashboard-Configuration)
+* [Operation Instructions](Operation-Instructions)
