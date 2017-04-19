@@ -1,1 +1,10 @@
 ### 2017
+* [0 - PQ Dashboard User's Group Meeting 04 18 2017 - FINAL.pdf](user-group/2017/0%20-%20PQ%20Dashboard%20User%27s%20Group%20Meeting%2004%2018%202017%20-%20FINAL.pdf)
+* [1 - Robertson - PQ Dashboard Overview.pdf](user-group/2017/1%20-%20Robertson%20-%20PQ%20Dashboard%20Overview.pdf)
+* [2 - Wills - PQ Dashboard Installation.pdf](user-group/2017/2%20-%20Wills%20-%20PQ%20Dashboard%20Installation.pdf)
+* [3 - Wills - PQ Dashboard Configuration.pdf](user-group/2017/3%20-%20Wills%20-%20PQ%20Dashboard%20Configuration.pdf)
+* [4 - Robertson - the openXDA API.pdf](user-group/2017/4%20-%20Robertson%20-%20the%20openXDA%20API.pdf)
+* [5 - Elmendorf - PD Dashboard 2016 Demonstration.pdf](user-group/2017/5%20-%20Elmendorf%20-%20PD%20Dashboard%202016%20Demonstration.pdf)
+* [7 - Robertson - PQ Dashboard 2017.pdf](user-group/2017/7%20-%20Robertson%20-%20PQ%20Dashboard%202017.pdf)
+* [8 - Wills - openEAS Demonstration.pdf](user-group/2017/8%20-%20Wills%20-%20openEAS%20Demonstration.pdf)
+* [Round Table Notes.pdf](user-group/2017/Round%20Table%20Notes.pdf)
