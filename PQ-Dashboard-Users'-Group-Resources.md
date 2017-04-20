@@ -5,6 +5,7 @@
 * [3 - Wills - PQ Dashboard Configuration.pdf](user-group/2017/3%20-%20Wills%20-%20PQ%20Dashboard%20Configuration.pdf)
 * [4 - Robertson - the openXDA API.pdf](user-group/2017/4%20-%20Robertson%20-%20the%20openXDA%20API.pdf)
 * [5 - Elmendorf - PD Dashboard 2016 Demonstration.pdf](user-group/2017/5%20-%20Elmendorf%20-%20PD%20Dashboard%202016%20Demonstration.pdf)
+* [6 - Cooke - EPRI 2017 PQ Dashboard Contributions.pdf](user-group/2017/6%20-%202017%20UG%20Meeting%20EPRI%20Cooke.pdf)
 * [7 - Robertson - PQ Dashboard 2017.pdf](user-group/2017/7%20-%20Robertson%20-%20PQ%20Dashboard%202017.pdf)
 * [8 - Wills - openEAS Demonstration.pdf](user-group/2017/8%20-%20Wills%20-%20openEAS%20Demonstration.pdf)
 * [Round Table Notes.pdf](user-group/2017/Round%20Table%20Notes.pdf)
