@@ -9,3 +9,4 @@
 * [7 - Robertson - PQ Dashboard 2017.pdf](user-group/2017/7%20-%20Robertson%20-%20PQ%20Dashboard%202017.pdf)
 * [8 - Wills - openEAS Demonstration.pdf](user-group/2017/8%20-%20Wills%20-%20openEAS%20Demonstration.pdf)
 * [Round Table Notes.pdf](user-group/2017/Round%20Table%20Notes.pdf)
+* [Dashboard Use At TVA.pptx](user-group/2017/Dashboard%20Use%20At%20TVA.PPTX)
