@@ -12,3 +12,4 @@
 * [Dashboard Use At TVA.pptx](user-group/2017/Dashboard%20Use%20At%20TVA.PPTX)
 * [EPB_DashboardUsersGroupApril2017.pptx](user-group/2017/EPB_DashboardUsersGroupApril2017.pptx)
 * [Hawaiian Electric  Open PQ Dashboard Project.pptx](user-group/2017/Hawaiian%20Electric%20%20Open%20PQ%20Dashboard%20Project%20rev%202%20tcooke.pptx)
+* [PQ Dashboard Users Group 40517_v2.pptx (Georgia Transmission)](user-group/2017/PQ%20Dashboard%20Users%20Group%2040517_v2.pptx)
