@@ -11,3 +11,4 @@
 * [Round Table Notes.pdf](user-group/2017/Round%20Table%20Notes.pdf)
 * [Dashboard Use At TVA.pptx](user-group/2017/Dashboard%20Use%20At%20TVA.PPTX)
 * [EPB_DashboardUsersGroupApril2017.pptx](user-group/2017/EPB_DashboardUsersGroupApril2017.pptx)
+* [Hawaiian Electric  Open PQ Dashboard Project.pptx](user-group/2017/Hawaiian%20Electric%20%20Open%20PQ%20Dashboard%20Project%20rev%202%20tcooke.pptx)
