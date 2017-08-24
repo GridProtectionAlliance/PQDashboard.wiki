@@ -1,5 +1,3 @@
-1. Locate the PQ Dashboard icon in your programs list ![](http://gridprotectionalliance.org/images/products/PQDashboard/PQDashboardIcon.png) or navigate to `localhost/pqdashboard` in your web browser.
-
 ## Components of the Visual Display
 The visual display is composed of a context control bar just below the application banner, and three interactive visualization areas.  The right half of the display area below the context control bar is the fleet view panel.  It provides a comprehensive view of the reporting devices either on a map or in a grid.  The left half of the display area below the context control bar is divided into two panels with the overview panel above the detail panel.  The general operation of each of the panels remains the same for any type of information displayed.  The type of information to be visualized is specified by the tab selected in the context control bar.  
 ![](http://gridprotectionalliance.org/images/products/PQDashboard/PQDashboardOperation1.png)
