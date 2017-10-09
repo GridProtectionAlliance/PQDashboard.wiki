@@ -15,6 +15,7 @@
 * Add configuration options which allow the association of measurements with a deeper set of asset types.
 
 ## Ability to Edit Event Findings
+* Added UI to edit event information
 * Notes can be added
 
 ## Automatic Creation of Alarms
