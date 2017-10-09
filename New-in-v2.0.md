@@ -4,7 +4,7 @@
 * Shows files downloaded in the last 24 Hrs
 
 ## Navigation Refactoring
-* Added more additional drill-down levels
+* Added additional drill-down levels
 * Improved date range selection process
 
 ## Add APIs for exporting data
