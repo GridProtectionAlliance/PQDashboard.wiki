@@ -8,7 +8,7 @@
 * Improved date range selection process
 
 ## Add APIs for exporting data
-* Added web APIs for querying data from the database.
+* Added a web API for querying data from the database
 
 ## More Engineering Features
 * Ability to identify normal system operating events such as line switching, cap bank switching, etc.
