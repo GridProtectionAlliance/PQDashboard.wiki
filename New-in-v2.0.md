@@ -1,6 +1,6 @@
 ## Meter Activity tab
-* Shows 11 most active meters, sortable by activity in the last 24 hrs, 7 days, or 30 days
-* Shows 11 least active meters sortable by activity in the last 30 days, 90 days, or 180 days 
+* Shows 11 most active meters, sortable by events or files in the last 24 hrs, 7 days, or 30 days
+* Shows 11 least active meters sortable by events or files in the last 30 days, 90 days, or 180 days 
 * Shows files downloaded in the last 24 Hrs
 
 ## Navigation Refactoring
