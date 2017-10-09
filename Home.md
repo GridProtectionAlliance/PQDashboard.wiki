@@ -9,3 +9,4 @@ It is assumed that a user of the PQ Dashboard will have a basic understanding of
 * [Installation](Installation-Intro)
 * [User and Dashboard Configuration](User-and-Dashboard-Configuration)
 * [Operation Instructions](Operation-Instructions)
+* [New in v2.0](New-in-v2.0)
